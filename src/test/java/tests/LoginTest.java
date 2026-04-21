@@ -33,7 +33,7 @@ public class LoginTest extends BaseTest {
         loginPage.login(user, pass);
 
         Assert.assertTrue(loginPage.isLoginSuccessful(),
-            "Login success message not visible after valid login");
+            "Login success message  visible after valid login");
 
         ExtentReportManager.getTest().log(Status.PASS,
             "Success message: " + loginPage.getSuccessMessage());
