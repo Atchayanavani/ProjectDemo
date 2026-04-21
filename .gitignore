@@ -1,0 +1,6 @@
+target/
+.idea/
+*.class
+*.iml
+test-output/
+.DS_Store
